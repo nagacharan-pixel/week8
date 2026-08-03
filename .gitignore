@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Java / Maven
+backend/target/
+backend/.mvn/
+backend/*.iml
+backend/.classpath
+backend/.project
+backend/.settings/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+
+# Docker
+postgres_data/
